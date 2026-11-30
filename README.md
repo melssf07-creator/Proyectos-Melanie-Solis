@@ -12,7 +12,7 @@ Repositorio de proyectos de **Melanie Sayuri Solis Fuentes**, estudiante de Inge
 
 Con este proyecto gané la **medalla de bronce en [Infomatrix Latinoamérica](https://infomatrix.lat/convocatoria/)**, competencia de ciencia y tecnología organizada por Solacyt.
 
-**HerLAB** (*"Science for brilliant girls"*) es una app para iPhone/iPad hecha en **SwiftUI**. Enseña a niñas conceptos programación, lógica digital y ciencia a través de misiones gamificadas, con mujeres pioneras de la computación como guías. El objetivo es cerrar la brecha de género en STEM desde edades tempranas: que las niñas se vean como programadoras, ingenieras y científicas.
+**HerLAB** (*"Science for brilliant girls"*) es una app para iPhone/iPad hecha en **SwiftUI**. Enseña a niñas conceptos de programación, lógica digital y ciencia a través de misiones gamificadas, con mujeres pioneras de la computación como guías. El objetivo es cerrar la brecha de género en STEM desde edades tempranas: que las niñas se vean como programadoras, ingenieras y científicas.
 
 ### ¿Cómo funciona?
 
