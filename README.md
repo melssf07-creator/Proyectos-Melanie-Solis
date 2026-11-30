@@ -1,6 +1,6 @@
 # Proyectos Melanie Solis
 
-Repositorio de proyectos de **Melanie Sayuri Solis Fuentes**, estudiante de Ingeniería Mecatrónica en la UDLAP, capitana del equipo de robótica STEM UDLAP y fundadora de Rising Girls.
+Repositorio de proyectos de **Melanie Sayuri Solis Fuentes**, estudiante de Ingeniería Mecatrónica en la UDLAP.
 
 ---
 
@@ -12,7 +12,7 @@ Repositorio de proyectos de **Melanie Sayuri Solis Fuentes**, estudiante de Inge
 
 Con este proyecto gané la **medalla de bronce en [Infomatrix Latinoamérica](https://infomatrix.lat/convocatoria/)**, competencia de ciencia y tecnología organizada por Solacyt.
 
-**HerLAB** (*"Science for brilliant girls"*) es una app para iPhone/iPad hecha en **SwiftUI**. Enseña a niñas conceptos de programación, lógica digital y ciencia a través de misiones gamificadas, con mujeres pioneras de la computación como guías. El objetivo es cerrar la brecha de género en STEM desde edades tempranas: que las niñas se vean como programadoras, ingenieras y científicas.
+**HerLAB** (*"Science for brilliant girls"*) es una app para iPhone/iPad hecha en **SwiftUI**. Enseña a niñas conceptos programación, lógica digital y ciencia a través de misiones gamificadas, con mujeres pioneras de la computación como guías. El objetivo es cerrar la brecha de género en STEM desde edades tempranas: que las niñas se vean como programadoras, ingenieras y científicas.
 
 ### ¿Cómo funciona?
 
@@ -59,17 +59,6 @@ HerLAB/
 └── Assets.xcassets/           # Ícono, ilustraciones de Ada y Adele, ENIAC y compuertas lógicas
 ```
 
-### Cómo ejecutarlo
-
-Requiere **Xcode 15 o superior** e **iOS 17+**.
-
-1. Crea un proyecto nuevo en Xcode (*iOS App*, interfaz SwiftUI) llamado `HerLAB`.
-2. Reemplaza los archivos generados por el contenido de la carpeta `HerLAB/` de este repositorio (código y `Assets.xcassets`).
-3. En *Info* del target agrega las descripciones de permisos: cámara (`NSCameraUsageDescription`), micrófono (`NSMicrophoneUsageDescription`), reconocimiento de voz (`NSSpeechRecognitionUsageDescription`) y fotos (`NSPhotoLibraryUsageDescription`).
-4. Ejecuta en un iPhone o iPad. La misión de captura AR necesita un dispositivo físico con cámara.
 
 ---
 
-## Autora
-
-**Melanie Solis** — Ingeniería Mecatrónica, UDLAP · Capitana de STEM UDLAP · Fundadora de Rising Girls · IEEE Student Member
